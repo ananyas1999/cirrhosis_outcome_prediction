@@ -1,0 +1,10 @@
+catboost
+hyperopt
+imbalanced-learn
+matplotlib
+mlflow
+numpy
+pandas
+scikit-learn
+seaborn
+xgboost
